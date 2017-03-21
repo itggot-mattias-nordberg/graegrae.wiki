@@ -20,3 +20,28 @@ Mamma medelklass:
 
 Även med stabil ekonomi och rutin i livet kan appen användas. Dels är det ingen som kan storhandla utan en inköpslista och det finns alltid saker i huset som behöver fixas. Därför behövs checklistan lika mycket för en mamma eller pappa som för studenten. De skulle kunna lägga till listor över deras barns läxor och prov för att se till att de inte går till prov utan att ha pluggat. ”Vart försvann pengarna” kan användas för att kolla hur mycket av alla pengar som spenderas på de olika barnen, mat, saker till huset eller vad som helst som man vill ha lite extra koll på.
 
+# Personas
+
+## Unge
+Axel Bodén är en tolvårig kille som älskar choklad och Call of Duty. Han går på Ugglumsskolan i Partille och har presterar oftast på topp i skolan. Oftast efter skolan går han med sina kompisar till Ica och köper en chokladkaka och en Pucko, för att sedan gå hem till någon och spela Xbox. Axel får 350kr i månaden av sina föräldrar men förstår inte vart alla pengar försvinner. Han skulle väldigt gärna vilja börja träna på gym eftersom att han tycker att han är stark och vill bli starkare. Detta tycker Axels föräldrar inte är en bra idé och därför måste han betala gymkortet själv. Han förstår verkligen inte hur han ska lyckas att få 100kr över varje månad eftersom att han tycker att pengarna försvinner så fort.
+### Mål:
+Axels mål är att kolla vart hans pengar försvinner för att han ska kunna ha råd med gymkortet som han så gärna vill ha.
+
+## Mamma medelklass
+Karin Östväst är fyrtiofem år gammal och har en man och två bar, en kille och en tjej. De bor i en villa i sydvästra Göteborg. Hennes man Klas är inte hemma så mycket då han jobbar som en lastbilschaufför så Karin får för det mesta ta hand om barnen och hushållet själv. Barnen Kalle och Kajsa 12 respektive 10 år gamla och kan därför till viss del hjälpa mamma Karin med hushållet. Just nu jobbar Karin som revisor och pengar är inget problem för henne. Det är för det mesta tid på kvällar som är tight eftersom att hon jobbar till 18 och sen måste hon laga mat och städa huset mm. Karin har just insett att hennes barn faktiskt kan hjälpa till att dammsuga, tvätta och ta hand om disken så att familjen kan få mer tid tillsammans i soffan innan det är läggdags.
+### Mål:
+Målet för Karin är att på ett lätt sätt hålla koll på vad som behöver göras i huset så att hon kan slappna av på kvällarna.
+
+kvällarna.  
+
+# Scenarios 
+
+## Axel Bodén
+Axel har precis varit i affären med sina kompisar för att köpa choklad efter skolan, precis som vanligt. Denna gång gick det inte som Axel hade tänt sig då kortet visade ”medges ej”. Hans kompisar skrattade lite åt honom men var snälla och lånade ut pengar så att han kunde köpa chokladen ändå. Det är inte många i hans ålder som har kort att betala med så detta har inte hänt tidigare och Axel tycker att det är mycket pinsamt. Han har nu bestämt sig för att börja skriva upp vad han köper varje gång han spenderar pengar. 
+
+Axel har hört talas om appen Håll Koll och laddar ner den för att komma igång. När han kommer in på appen klickar han på ”Vart tog pengarna vägen?” eftersom att det är exakt vad han undrar. Han väljer sedan att lägga till ett nytt block och get blocket titeln ”juli”. Han lägger sedan till en ny betalning ”Lånat till choklad” på 18kr. 
+
+## Karin Östväst
+Karin har haft en dålig dag på jobbet med en kund som aldrig blev nöjd. När hon äntligen kommer hem till barnen lagar hon snabbt mat för att kunna lägga sig i soffan och mysa men när de har ätit klart kommer hon på att hon inte bara måste ta hand om disken utan det måste också tvättas, strykas, bäddas, dammsugas, putsas fönster, kläder strykas och bokhyllor måste dammas. Karin vill att allt skall bli klart innan maken Klas kommer hem imorgon. 
+Hon kommer på idén att de kan skriva upp allt i funktionen ”Check” i appen Håll Koll på datorn hemma och så kan de bocka av sakerna när de är klara med det, och eventuellt lägga till nya saker om det behövs. Väl inne på appen navigerar hon till ”Check” och lägger sedan till en ny checklista med de olika sakerna som skall göras. Hon säger åt barnen att ta duka undan maten medan hon själv slänger in en tvätt. Hon bockar sedan av att disken är fixad. 
+  
