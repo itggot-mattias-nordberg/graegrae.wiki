@@ -51,10 +51,10 @@ Hon kommer på idén att de kan skriva upp allt i funktionen ”Check” i appen
 
 ## Rutor
 Rutor skall ha rundade hörn.
-Stora rutor – 10px 
-Mindre rutor – 4px
-Kort som kan klickas på – 15px
-Menys nedre hörn – 15px
+* Stora rutor – 10px 
+* Mindre rutor – 4px
+* Kort som kan klickas på – 15px
+* Menys nedre hörn – 15px
 Rutor skall ha en ram på 1px med färg enligt färgchemat.
 I vita samt andra ljusa rutor har texten alltid färgen #95989A, annars är färgen vit.
 
@@ -81,9 +81,9 @@ Headern skall ha ett eller flera ord i mitten som får användaren att veta vilk
 All text på sidan, förutom stora textblock, skall ha typsnittet Gabriola. 
 Vid stora textblock används Arial.
 Teckensnittet spelar roll på hur mycket som finns i blocket.
-Vid endast ord för t.ex. navigering används 50px. 
-Header 55px.
-Knappar 20px.
+* Vid endast ord för t.ex. navigering används 50px. 
+* Header 55px.
+* Knappar 20px.
 
 ## Popup
 Det är endast popups där man måste skriva i något som har en skugga i bakgrunden.
