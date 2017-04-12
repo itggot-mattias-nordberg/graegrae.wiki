@@ -1,5 +1,3 @@
-Welcome to the graegrae wiki!
-
 # Målanalys #
 
 ### Brainstorm
