@@ -45,3 +45,46 @@ Axel har hört talas om appen Håll Koll och laddar ner den för att komma igån
 Karin har haft en dålig dag på jobbet med en kund som aldrig blev nöjd. När hon äntligen kommer hem till barnen lagar hon snabbt mat för att kunna lägga sig i soffan och mysa men när de har ätit klart kommer hon på att hon inte bara måste ta hand om disken utan det måste också tvättas, strykas, bäddas, dammsugas, putsas fönster, kläder strykas och bokhyllor måste dammas. Karin vill att allt skall bli klart innan maken Klas kommer hem imorgon. 
 Hon kommer på idén att de kan skriva upp allt i funktionen ”Check” i appen Håll Koll på datorn hemma och så kan de bocka av sakerna när de är klara med det, och eventuellt lägga till nya saker om det behövs. Väl inne på appen navigerar hon till ”Check” och lägger sedan till en ny checklista med de olika sakerna som skall göras. Hon säger åt barnen att ta duka undan maten medan hon själv slänger in en tvätt. Hon bockar sedan av att disken är fixad. 
   
+# Stilguide
+
+**Det viktigaste med hur appens layout är att den skall vara ren, utan saker som kan tillföra förvirring.** 
+
+## Rutor
+Rutor skall ha rundade hörn.
+Stora rutor – 10px 
+Mindre rutor – 4px
+Kort som kan klickas på – 15px
+Menys nedre hörn – 15px
+Rutor skall ha en ram på 1px med färg enligt färgchemat.
+I vita samt andra ljusa rutor har texten alltid färgen #95989A, annars är färgen vit.
+
+## Ikoner
+Generellt gäller rundade hörn för ikonerna. Exempel på det är:
+Ikonen för en meny är en pil med rundade hörn. 
+Ikonen för att lägga till saker är ett tjockare + med rundade hörn. 
+Ikonen för att ta bort saker är ett tjockare x med rundade hörn. 
+
+## Menyer
+Menyer har rundade hörn på alla hörn utom det närmst ikonen för menyn. Rundning på menyer är 20px.
+Menyn skall endast ha korta ord eller delar av ord som är relevanta för att veta vart länken leder. Ett exempel är ”Check” för att komma till en checklista.
+
+## Färgschema
+Det färgschema som följs är pastellfärger. Detta får appen att bli mer livlig.  
+![Pastell](http://biarask.se/farg_stil/bilder/fyra-var.png)
+Grunden till färgschemat ligger i denna länk:   https://tinyurl.com/mure2jt. 
+
+
+## Header
+Headern skall ha ett eller flera ord i mitten som får användaren att veta vilken sida den är inne på. Utöver texten skall det endast finnas en knapp för menyn och om nödvändigt en knapp för att söka på sidan. 
+
+## Tecken
+All text på sidan, förutom stora textblock, skall ha typsnittet Gabriola. 
+Vid stora textblock används Arial.
+Teckensnittet spelar roll på hur mycket som finns i blocket.
+Vid endast ord för t.ex. navigering används 50px. 
+Header 55px.
+Knappar 20px.
+
+## Popup
+Det är endast popups där man måste skriva i något som har en skugga i bakgrunden.
+Popups skall vara tydliga och endast förekomma för att användaren lättare skall förstå vad som skall göras.
